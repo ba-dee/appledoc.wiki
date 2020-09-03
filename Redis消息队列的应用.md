@@ -85,9 +85,9 @@ public class RedisDelayingQueue<T> {
     }
 }
 ```
-上述代码有一个缺点就是 同一个任务会被多个线程获取然后zrem进行消费，造成浪费。lua zrangebyscore+zrem 放入服务端有话  
+上述代码有一个缺点就是 同一个任务会被多个线程获取然后zrem进行消费，造成浪费。lua zrangebyscore+zrem 放入服务端 
 
-redis为啥不能保证100%可靠性？
+redis为啥不能保证100%可靠性？   
 先把写命令追加到aof buffer中，下一次进入事件循环循环后，再将buffer写到磁盘上。
 
    
