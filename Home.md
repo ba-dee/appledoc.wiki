@@ -7,9 +7,10 @@ set mset del exists get mget  expire setex setnx  incr incrby
 * 右进左出(队列) rpush llen lpop 
 * 右进右出（栈） rpush llen rpop 
 * 慢操作 lindex ltrim (负数表示倒数第几个)
-
-## map 
- 
+## hash
+* 相当于Hashmap reHash 方法不同
+* 其特点使其具备了保存存储整个结构，在获取的时候可以获取单个子项（相比较string的优势）（缺点是存储消耗高于string）
+* hset hgetall(获取所有)  hlen hget（获取单个子项） hmset（批量设置） hincrby  
 ## set 
 ## zset 
-## hash
+
