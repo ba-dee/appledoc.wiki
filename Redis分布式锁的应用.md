@@ -88,6 +88,10 @@ public class RedisWithReentrantLock {
      }
 }
 ```
+#锁冲突的解决（没有加上锁）
+* 直接抛出异常，通知用户稍后重试；
+* sleep 一会再重试；
+* 将请求转移至延时队列，过一会再试；
 
 
 
