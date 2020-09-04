@@ -7,6 +7,10 @@ docker pull redislabs/rebloom # 拉取镜像
 docker run -p6379:6379 redislabs/rebloom # 运行
 # 使用
 bf.add bf.exits bf.madd bf.mexists bf.reserve[key][error_ratge][inital_size]
+# 附件
+
+[计算器](https://krisives.github.io/bloom-calculator/)
+[算法详解](https://www.cnblogs.com/allensun/archive/2011/02/16/1956532.html)
 
 
 
