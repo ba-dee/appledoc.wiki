@@ -22,8 +22,6 @@ Redis 通常是每隔 1s 左右执行一次 fsync 操作，周期 1s
 
 # Watch
 
-#PubSub
+# PubSub
 
-#小对象压缩
-
-
+# 小对象压缩
