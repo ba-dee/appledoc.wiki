@@ -1,5 +1,5 @@
 举例，系统限定用户的某个行为在指定时间里只允许发生N次
-```java:
+```Java:
 public class SimpleRateLimiter {
     private Jedis jedis;
     public SimpleRateLimiter(Jedis jedis) {
