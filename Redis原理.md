@@ -1,6 +1,7 @@
 # 内存
 # nio
-# RESP(Redis Serialization Protocol) 易于实现异常简单，解析性能极好。大量冗余的回车和空格
+# RESP(Redis Serialization Protocol) 
+易于实现异常简单，解析性能极好。大量冗余的回车和空格
 # 快照原理（COWCopy ON Write）frok 子进程
 ```java:   
 pid = os.fork()
